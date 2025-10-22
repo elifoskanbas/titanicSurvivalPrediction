@@ -1,4 +1,4 @@
-# Titanic Survival Prediction 🚢
+# Titanic Survival Prediction 
 
 This project demonstrates a machine learning pipeline for predicting passenger survival on the Titanic using the `RandomForestClassifier` from scikit-learn. The dataset is loaded from the Hugging Face datasets library and preprocessed before training.
 
